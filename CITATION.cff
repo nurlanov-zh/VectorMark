@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying NeurIPS 2026 paper."
+type: software
+title: "VectorMark"
+authors:
+  - family-names: "Nurlanov"
+    given-names: "Zhakshylyk"
+  - family-names: "Weißberg"
+    given-names: "Tobias"
+  - family-names: "Bernard"
+    given-names: "Florian"
+repository-code: "https://github.com/nurlanov-zh/VectorMark"
+url: "https://github.com/nurlanov-zh/VectorMark"
+license: MIT
+
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Bit Matching: Orthogonal Watermarks for Collusion-Resistant Image Fingerprinting"
+  authors:
+    - family-names: "Nurlanov"
+      given-names: "Zhakshylyk"
+    - family-names: "Weißberg"
+      given-names: "Tobias"
+    - family-names: "Bernard"
+      given-names: "Florian"
+  collection-title: "Advances in Neural Information Processing Systems"
+  year: 2026
+  url: "https://openreview.net/forum?id=wwfGrsZBIz"
